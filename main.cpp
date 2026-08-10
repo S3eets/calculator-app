@@ -7,6 +7,7 @@ int add(int a, int b)
 
 int subtract(int a, int b)
 {
+    std::cout << "New things added to feature branch" << std::endl;
     return a - b;
 }
 
