@@ -2,6 +2,7 @@
 
 int add(int a, int b)
 {
+    cout << "This is add function" << endl;
     return a + b;
 }
 
